@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
